@@ -39,10 +39,16 @@ a {
     text-decoration: none;
 }
 
-.introduction {
+.hero {
+    display: flex;
+    justify-content: space-between;
+}
 
+.hero > * {
+    border: 2px solid red;
 }
 .main-text {
+    margin: 0;
     font-size: 48px;
     font-weight: 900;
     color: #F9F4F8;
