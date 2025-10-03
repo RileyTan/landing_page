@@ -4,6 +4,7 @@ body {
     flex-direction: column;
     margin: 0;
     color: white;
+    background-color: gray;
 }
 
 img {
@@ -13,9 +14,10 @@ img {
 .top {
     background-color: #1F2937;
     font-family: Roboto;
-    display: flex;
+    /* display: flex;
     flex-direction: column;
-    padding: 0 250px;
+    padding: 0 250px; */
+    padding: 10px 250px;
 }
 
 ul {
