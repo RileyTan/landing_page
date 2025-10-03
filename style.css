@@ -8,25 +8,27 @@ body {
 }
 
 img {
-    height: 200px;
+    height: 300px;
     width: auto;
 }
-.top {
+.top { /* Controls the entire blue background portion */
     background-color: #1F2937;
     font-family: Roboto;
-    /* display: flex;
+    padding: 10px 200px;
+    display: flex;
     flex-direction: column;
-    padding: 0 250px; */
-    padding: 10px 250px;
 }
 
-ul {
+.top > * {
+    border: 2px solid red;
+}
+
+ul { /* Controls the headers */
     display: flex;
     gap: 16px;
     list-style-type: none;
-    margin-top: 10px;
     padding: 0;
-    align-items: center;
+    margin-bottom: 100px;
 }
 
 li.logo {
@@ -44,10 +46,13 @@ a {
 .hero {
     display: flex;
     justify-content: space-between;
-}
+    box-sizing: border-box;
+    height: 300px;
+    gap: 25px;
+}   
 
-.hero > * {
-    border: 2px solid red;
+p {
+    width: 550px;
 }
 .main-text {
     margin: 0;
@@ -56,10 +61,25 @@ a {
     color: #F9F4F8;
 }
 .secondary-text {
-    font-size: 24px;
-    color: #F9F4F8;
+    font-size: 18px;
+    color: #E5E7EB
 }
 
+button {
+    background-color: #3882F6;
+    color: white;
+    padding: 10px;
+    border-radius: 15px;
+    font-weight: 1000;
+}
+
+.information {
+    color: #1F2937;
+}
+
+.title {
+    font-size: ;
+}
 .quote {
     background-color: #E5E7EB;
     font-size: 36px;
