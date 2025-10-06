@@ -1,5 +1,4 @@
 body {
-    min-height: 100vh;
     display: flex;
     flex-direction: column;
     margin: 0;
@@ -128,23 +127,40 @@ button {
     color: black;
     margin: 0;
 }
-/*
-<div class="container">
-        <div class="call">
-            <div class="left">
-                <p>Eat something!</p>
-                <p>Check out your options</p>
-            <div class="right">
-            <div>
-                <button>Sign Up</button>
-            </div>
-        </div>                
-</div>
-*/
+
 .call {
-    background-color: #3882F6;
+    display: flex;
+    justify-content: center;
+    padding: 100px 0px;
 }
 
+.blue-section {
+    display: flex;
+    padding: 50px 150px;
+    background-color: #3882F6;
+    border-radius: 8px;
+    gap: 100px;
+    align-items: center;
+}
+.action {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+}
+
+.sign-up {
+    margin: 0;
+    padding: 0;
+    font-weight: 300;
+    color: whitesmoke;
+}
+
+.sign-up-button {
+    border: 1px solid white;
+    padding: 10px 30px;
+
+}
 .footer {
     background-color: #1F2937;
     text-align: center;
