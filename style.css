@@ -106,26 +106,40 @@ button {
 }
 .quote {
     background-color: #E5E7EB;
+    color: #848683;
+    padding: 150px 0px;
     display: flex;
     flex-direction: column;
-    justify-content: centre;
+    justify-content: center;
     align-items: center;
-    color: #848683;
-    padding: 150px;
-    gap: 10px;
+    font-size: 36px;
 }
 
 .actual-quote {
-    font-size: 36px;
     font-weight: 300;
-    
+    width: 60%;
 }
 
-.shellstrop {
-    margin-left: 180px;
+.thor {
+    width: 60%;
+    text-align: right;
     font-weight: 800;
-    color: black
+    font-size: 30px;
+    color: black;
+    margin: 0;
 }
+/*
+<div class="call">
+        <div class="left">
+            <p>Eat something!</p>
+            <p>Check out your options</p>
+        </div>
+
+        <div class="right">
+            <button>Sign Up</button>
+        </div>
+    </div>
+*/
 
 
 .footer {
