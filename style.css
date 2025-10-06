@@ -129,19 +129,25 @@ button {
     margin: 0;
 }
 /*
-<div class="call">
-        <div class="left">
-            <p>Eat something!</p>
-            <p>Check out your options</p>
-        </div>
-
-        <div class="right">
-            <button>Sign Up</button>
-        </div>
-    </div>
+<div class="container">
+        <div class="call">
+            <div class="left">
+                <p>Eat something!</p>
+                <p>Check out your options</p>
+            <div class="right">
+            <div>
+                <button>Sign Up</button>
+            </div>
+        </div>                
+</div>
 */
-
+.call {
+    background-color: #3882F6;
+}
 
 .footer {
     background-color: #1F2937;
+    text-align: center;
+    padding: 50px 0;
+    font-size: 20px;
 }
